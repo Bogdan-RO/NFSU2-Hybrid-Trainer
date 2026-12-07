@@ -17,7 +17,7 @@
 * **One-Click Restore:** Safely restores original factory car stats at any moment.
 * **3 Languages & 2 Themes:** Built-in **English**, **Русский**, and **Română** interface with **Dark** and **Light** themes.
 
-### 🖼 Скриншоты  / Screenshots / Capturi de ecran-
+### 🖼 Скриншоты  / Screenshots / Capturi de ecran:
 <img width="762" height="728" alt="bandicam 2026-12-07 22-14-29-851" src="https://github.com/user-attachments/assets/f5a1ac36-3bf7-4c6a-b300-06008a9aa388" />
 <br><br>
 <img width="762" height="728" alt="bandicam 2026-12-07 22-19-53-406" src="https://github.com/user-attachments/assets/8f85faf3-df1e-4b35-9e50-d47c393d864b" />
