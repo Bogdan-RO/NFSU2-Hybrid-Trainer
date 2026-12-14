@@ -10,7 +10,7 @@
 ---
 
 ### ✨ Key Features / Основные возможности
-* **Live RAM Tuning:** Modify engine torque curves (`1.0x – 4.0x`) and rev limiters (`8500 – 14000 RPM`) directly in game memory without permanently corrupting game files.
+* **Live RAM Tuning:** Modify engine torque curves (`1.0x – 4.0x`) and rev limiters (`8500 – 14000 RPM`) directly in game memory (RAM) without modifying any game files on disk.
 * **Multi-Car Presets:** Tune multiple dealership cars at once, save them to the active memory list, and switch between them freely in the garage.
 * **Config Export / Import (`.json`):** Save your tuned car setups to a `.json` profile and load them anytime (sample config included in `My config/`).
 * **Auto-Save Game Path:** Remembers your selected NFSU2 folder automatically.
