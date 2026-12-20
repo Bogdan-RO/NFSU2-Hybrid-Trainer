@@ -8,6 +8,7 @@
 
 ![Downloads](https://img.shields.io/github/downloads/Bogdan-RO/NFSU2-Hybrid-Trainer/total)
 ---
+[![](https://markdown-videos-api.jorgenkh.no/youtube/e9WkIKhPWUM)](https://youtu.be/e9WkIKhPWUM)
 
 ### ✨ Key Features / Основные возможности
 * **Live RAM Tuning:** Modify engine torque curves (`1.0x – 4.0x`) and rev limiters (`8500 – 14000 RPM`) directly in game memory (RAM) without modifying any game files on disk.
