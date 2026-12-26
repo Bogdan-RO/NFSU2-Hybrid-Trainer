@@ -7,7 +7,7 @@
 
 📥 **[DOWNLOAD / СКАЧАТЬ / DESCARCĂ (v1.0)](https://github.com/Bogdan-RO/NFSU2-Hybrid-Trainer/releases/download/v1.0/NFSU2.Hybrid.Trainer.v1.0.zip)**
 
-<img src="https://img.shields.io/github/downloads/Bogdan-RO/NFSU2-Hybrid-Trainer/total?style=flat-square&logo=github&logoColor=white&label=downloads&labelColor=24292F&color=4D9900" alt="Downloads" width="111"><br>
+<img src="https://img.shields.io/github/downloads/Bogdan-RO/NFSU2-Hybrid-Trainer/total?style=flat-square&logo=github&logoColor=white&label=downloads&labelColor=24292F&color=3D444D" alt="Downloads" width="111"><br>
 ---
 [![](https://markdown-videos-api.jorgenkh.no/youtube/e9WkIKhPWUM)](https://youtu.be/e9WkIKhPWUM)
 
